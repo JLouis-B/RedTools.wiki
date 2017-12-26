@@ -21,28 +21,32 @@ The second way to extract the textures is with the the Lua utils for The Witcher
 
 The uncook command of the Modkit has extracted many files, not only the textures, but some useful files hasn't been extracted by it.
 In particular the buffers of the meshes and the rigging files.
-So we will use an other tool to get this missing files.
-The only problem with this tool is that it can't extract the textures, so it's why we have used the Modkit to extract the textures before.
+So in this step we will use the Witcher Converter to get this missing files.
+They are stored in BUNDLE files, they store most of the files except the textures (they are in the CACHE files), so it's why we have used the Modkit to extract the textures before.
 
-In the first place, you have to unzip the .bundle files which contains the data of the game like the 3D models.
 To do this :
-- Download QuickBMS
-- Download this script for QuickBMS
-- Launch QuickBMS
-- First, you should select the witcher 3 script that you have downloaded previously (witcher3_bundleOnly.bms)
-- Next, select the .bundle files that do you want unpack (they are in the 'content' folder of the game)
-You can select the content folder to export all the bundle, but there are a lot of useless files for us (and more files = slower research in the tool), and the "blob" and "buffer" bundle contains the most importants files.
-- And next select the destination folder where the files will be unpacked.
-It should be the folder where you have extracted the textures with the Modkit.
+- Download, unzip and start The Witcher 3D models converter
+- Go to "The Witcher tools/The Witcher 3/BUNDLE extractor"
+- Select the destination folder where the files will be unpacked : It should be the folder where you have extracted the textures with the Modkit.
+- Select the .bundle files that do you want unpack (they are in the 'content' folder of the game)
+You can just select the content folder to export all the bundles, but there are a lot of useless files for us : the "blob" and "buffer" bundles contain the most important files.
+
 
 When you have done this, you can find the w2mesh files of the game that you can open on the software in the folder where you have extracted the bundles.
 For each .w2mesh file that you want to open, you should have a corresponding .buffer file (For example when you try to open "t_01__cat.w2mesh", in the same folder you should have a file named "t_01__cat.w2mesh.1.buffer").
 If you don't find the buffer file, it's probably that because you havn't extracted a bundle with the corresponding buffer file. (the bundle which contain the buffers are in many cases called "buffer.bundle")
 It's necessary to do this, if you try to open the w2mesh file without the buffer, the tool will simply load nothing.
 
+Now we will do a last step to improve the performance of the search tool 👍 
+- In the subfolder "tools" of your The Witcher 3D Converter folder, copy the script "listing.bat", and paste it in the folder where you have extracted all your file
+- Double clic on the script to run it
+It will simply generate a file with the list of all your extracted files and the search tool of The Witcher 3D Converter will automatically detect it and speed up the tool.
+If you changes/removes/extract new files in your folder, run the script again to rebuild this index.
+
+
 ### Use the tool
 
-- Download, unzip and start The Witcher 3D models converter
+- Start The Witcher 3D models converter
 - At the top of the window, set the folder where your bundles are extracted.
 
 - Go to "Menu/Options/TW3 Settings", and set the path of the folder where you have the unpacked textures of the game. (probably the folder where you have extracted the bundles)
