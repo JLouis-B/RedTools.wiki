@@ -64,21 +64,27 @@ If you changes/removes/extract new files in your folder, run the script again to
 
 ![](http://jlouisb.users.sourceforge.net/img/tuto_w3_blend.PNG)
 
-### Export the rigged models
+### Export the rigged and animated models
 
 In a previous screen, you can see that the mesh has 0 joint (0 bone).
 It's because the skeleton is a feature disabled by default because it's still experimental. To enable it, go to Menu/Options/TW3 and enable it.
+
 Now, if you reload the mesh, the bones have been loaded, but the hierarchy of the bones hasn't been created, simply because this information is not stored in the .w2mesh file, but in a separate .w2rig file.
 So if you export your mesh now, you will have the bones but without the hierarchy.
 But with the tool, you have the possibility to select the .w2rig file of the mesh to fix this problem and export your mesh with a good hierarchy.
+
 Simply go to "The Witcher tools/Set rig" and select the .w2rig file to use.
 You can see the skeleton with "Display/Skeleton".
+
+Next you can also load the animations of your model with a similar process.
+go to "The Witcher tools/The Witcher 3/Load animations" and select the .w2anims file to load.
+
+Like for the mesh en entity files, the rig and animation files can also be loaded from the search tool.
 
 ![](http://jlouisb.users.sourceforge.net/img/tuto_w3_skeleton.png)
 
 After this step, for the export itself, check the informations given on the tuto for TW2, it's exctacly the same things.
 The workflow described is not super user friendly, but I havn't find better yet.
-Bones support with the Collada is planned, but I don't know when, this feature is still in development in the Assimp library.
 
 About the characters, they are often splitted into differents w2mesh files.
 You can load differents file to export them in a single export with "Menu/Add mesh(es)" 
