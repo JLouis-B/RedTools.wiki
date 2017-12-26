@@ -1,6 +1,7 @@
-### Unzip your pack0
+### Unzip your pack0.dzip file
 
 In the first place, you have to unzip the file pack0.dzip which contains the 3D models of the game.
+
 To do this :
 - Download, unzip and start The Witcher 3D models converter
 - Go to "The Witcher tools/The Witcher 2/DZIP extractor"
@@ -9,16 +10,16 @@ To do this :
 
 ### Use the W2ENT Converter to convert the models
 
-- Start the W2ENT Converter
-- At the top of the window, set the folder where your pack0 is extracted
+- Start The Witcher 3D models converter
+- At the top of the window, set the folder where your files are extracted
 
 ![](http://jlouisb.users.sourceforge.net/img/tuto_w2_pack0.png)
 
 - Load your w2ent or w2mesh file. If you search something but you don't know where is the file where it's stored, you can use the search tool (Menu/Search).
-- Select an output format, the name of the output file, and click the "Convert ->" button. You can change some export settings in the options menu (Menu/Options)
+- Select an output format, the name of the output file (without the extension), and click the "Convert ->" button. You can change some export settings in the options menu (Menu/Options)
 
 - And now you can import this in a 3D modeling software
-Please note that the software is made to load the w2ent/w2mesh of the pack0 folder, not the w2ent/w2mesh from the Redkit files.
+Please note that the software is made to load the w2ent/w2mesh of the pack0 folder, not the w2ent/w2mesh from the Redkit files. (the file format has evolved for the files of the Redkit so it's not supported)
 
 ### Export characters and rigged models
 
