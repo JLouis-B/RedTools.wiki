@@ -14,6 +14,8 @@ You can extract the files of the game in the "content" folder or the files of th
 The outdir parameter is the folder where you want to extract all the files.
 The "-imgfmt=png" can be changed, I have set png, but you can also use bmp, jpg or tga, in all the cases it will works with this tool.
 
+![](http://jlouisb.users.sourceforge.net/img/tuto_w3_modkit.PNG)
+
 Check the documentation of the Modkit for more informations.
 The second way to extract the textures is with the the Lua utils for The Witcher 3 (deprecated since the official Modkit has been released)
 
@@ -49,13 +51,20 @@ If you changes/removes/extract new files in your folder, run the script again to
 - Start The Witcher 3D models converter
 - At the top of the window, set the folder where your bundles are extracted.
 
+![](http://jlouisb.users.sourceforge.net/img/tuto_w3_baseDir.png)
+
 - Go to "Menu/Options/TW3 Settings", and set the path of the folder where you have the unpacked textures of the game. (probably the folder where you have extracted the bundles)
 - If you have extracted your textures with the LUA utils : At the first usage of the software, if you have unpacked the textures, click 'The Witcher 3 tools/clean textures path'. It simply removes the triple extensions of the textures to make a simple .dds extension, it necessary if you want that the soft load the textures.
 - Load your w2ent or w2mesh file. If you search something but you don't know where is the file where it's stored, you can use the search tool (Menu/Search).
 - Select an output format, the name of the output file, and click the "Convert ->" button. You can change some export settings in the options menu (Menu/Options)
 
+![](http://jlouisb.users.sourceforge.net/img/tuto_w3.PNG)
+
 - And now you can import this in a 3D modeling software
-Export the rigged models
+
+![](http://jlouisb.users.sourceforge.net/img/tuto_w3_blend.PNG)
+
+### Export the rigged models
 
 In a previous screen, you can see that the mesh has 0 joint (0 bone).
 It's because the skeleton is a feature disabled by default because it's still experimental. To enable it, go to Menu/Options/TW3 and enable it.
@@ -65,8 +74,10 @@ But with the tool, you have the possibility to select the .w2rig file of the mes
 Simply go to "The Witcher tools/Set rig" and select the .w2rig file to use.
 You can see the skeleton with "Display/Skeleton".
 
+![](http://jlouisb.users.sourceforge.net/img/tuto_w3_skeleton.png)
+
 After this step, for the export itself, check the informations given on the tuto for TW2, it's exctacly the same things.
-The workflow descrided is not super user friendly, but I havn't find better yet.
+The workflow described is not super user friendly, but I havn't find better yet.
 Bones support with the Collada is planned, but I don't know when, this feature is still in development in the Assimp library.
 
 About the characters, they are often splitted into differents w2mesh files.
