@@ -39,11 +39,7 @@ For each .w2mesh file that you want to open, you should have a corresponding .bu
 If you don't find the buffer file, it's probably that because you havn't extracted a bundle with the corresponding buffer file. (the bundle which contain the buffers are in many cases called "buffer.bundle")
 It's necessary to do this, if you try to open the w2mesh file without the buffer, the tool will simply load nothing.
 
-Now we will do a last step to improve the performance of the search tool 👍 
-- In the subfolder "tools" of your The Witcher 3D Converter folder, copy the script "listing.bat", and paste it in the folder where you have extracted all your file
-- Double clic on the script to run it
-It will simply generate a file with the list of all your extracted files and the search tool of The Witcher 3D Converter will automatically detect it and speed up the tool.
-If you changes/removes/extract new files in your folder, run the script again to rebuild this index.
+Next check [this step](https://github.com/JLouis-B/RedTools/wiki/Optimize-the-search-tool)
 
 
 ### Use the tool
