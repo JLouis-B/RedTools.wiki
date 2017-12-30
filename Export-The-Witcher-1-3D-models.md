@@ -9,6 +9,8 @@ To do this :
 - Select the .key files that do you want unpack : Basically a .key file contains a list of .bif files
 You can extract main.key wich contains most of the files of the game
 
+Next check [this step](https://github.com/JLouis-B/RedTools/wiki/Optimize-the-search-tool)
+
 ### Use the W2ENT Converter to convert the models
 - Start The Witcher 3D models converter
 - At the top of the window, set the folder where your files are extracted
