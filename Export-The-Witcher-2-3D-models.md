@@ -8,6 +8,8 @@ To do this :
 - Select the destination folder where the files will be unpacked
 - Select the .dzip files that do you want unpack : pack0.dzip contain most of the files of the game
 
+Next check [this step](https://github.com/JLouis-B/RedTools/wiki/Optimize-the-search-tool)
+
 ### Use the W2ENT Converter to convert the models
 
 - Start The Witcher 3D models converter
