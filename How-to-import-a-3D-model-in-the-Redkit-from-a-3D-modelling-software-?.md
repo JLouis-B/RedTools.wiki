@@ -1,4 +1,4 @@
-### Export your models
+### Prepare your models
 
 In the first place, you have to export your 3D models in a format supported by the converter.
 The list of the supported formats is the list of the formats supported by the Irrlicht engine or by the Assimp, you can find these list [here](http://irrlicht.sourceforge.net/?page_id=45) and [here](https://github.com/assimp/assimp) (There's also 3D World Studio (.smf) because these lists is not up to date).
@@ -14,6 +14,8 @@ If you use a collision mesh, it works exactly like the LODs, set your collision 
 In this example, I have made a little 3D model in Blender (with 2 LODs), and I exported it in the .obj format, because it's a very simple format, and it is well supported by Blender and Irrlicht.
 
 ![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_LOD0.PNG)
+
+### Usage of the converter
 
 After this, I import these files in the converter. To do this :
 - Start the converter
@@ -32,6 +34,9 @@ After this, I import these files in the converter. To do this :
 - After this, select "RedEngine (.re)" in the format selector, set the name of your file, and click on the "Export" button.
 
 Now you have your .re file.
+
+### Import in the Redkit
+
 Open the Redkit, and import the textures before the .re file.
 Import your .re file, and your model is in the redkit.
 
