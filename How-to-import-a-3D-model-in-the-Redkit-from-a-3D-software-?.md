@@ -1,7 +1,7 @@
 ### Prepare your models
 
 In the first place, you have to export your 3D models in a format supported by the converter.
-The list of the supported formats is the list of the formats supported by the Irrlicht engine or by the Assimp, you can find these list [here](http://irrlicht.sourceforge.net/?page_id=45) and [here](https://github.com/assimp/assimp) (There's also 3D World Studio (.smf) because these lists is not up to date).
+The list of the supported formats is the list of the formats supported by the Irrlicht engine or by the Assimp, you can find these list [here](http://irrlicht.sourceforge.net/?page_id=45) and [here](https://github.com/assimp/assimp) (There's also 3D World Studio (.smf) and other because these lists aren't up to date).
 
 About the textures of your model :
 - Don't use capital letters in the name of the textures, it can cause problems
@@ -11,7 +11,7 @@ About the textures of your model :
 If you use more than one LOD, you should set each LOD at the same position in your 3D software and export each LOD in a separated file (one file per LOD).
 If you use a collision mesh, it works exactly like the LODs, set your collision mesh at the position of the object and export the collision mesh in a separated file.
 
-In this example, I have made a little 3D model in Blender (with 2 LODs), and I exported it in the .obj format, because it's a very simple format, and it is well supported by Blender and Irrlicht.
+In this example, I have made a little 3D model in Blender (with 2 LOD), and I exported it in the .obj format, because it's a very simple format well supported by Blender and Irrlicht.
 
 ![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_LOD0.PNG)
 
@@ -23,11 +23,11 @@ After this, I import these files in the converter. To do this :
 
 ![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_lod0_w2ent.PNG)
 
-- To add the LOD1, I go to .RE tools/LOD/LOD1 to select the LOD1 layer, and I load the LOD1 model with the "Select 3D models" button.
+- To add the LOD1 (less detailed), I go to .RE tools/LOD/LOD1 to select the LOD1 layer, and I load the LOD1 model with the "Select 3D models" button.
 
 ![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_menu_lod.png)
 
-- Now, I will set the size of my object. I go to .RE tools/Size, and I set the size of the object. This is the same size as the Redkit size.
+- Now, I will set the size of my object. I go to Redkit tools/Size, and I set the size of the object. This will be the size of the object in the redkit.
 
 ![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_size.PNG)
 
@@ -38,6 +38,6 @@ Now you have your .re file.
 ### Import in the Redkit
 
 Open the Redkit, and import the textures before the .re file.
-Import your .re file, and your model is in the redkit.
+Import your .re file (right click/import/mesh), and your model is ready in the redkit.
 
 ![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_redkit.PNG)
