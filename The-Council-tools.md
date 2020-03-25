@@ -7,7 +7,7 @@ The CPK are large files that contain all the files in the game.
 So the first thing to do is to extract all the files they contain.
 
 To do this :
-- Download, unzip and start The Witcher 3D models converter
+- [Download](https://github.com/JLouis-B/RedTools/releases), unzip and start The Witcher 3D models converter
 - Go to "Other games tools/The Council/The Council unpacker"
 - Select the destination folder where the files will be unpacked in the "Destination folder" field
 - Select the .cpk files that do you want unpack in the "CPK file" field, click on "Extract" and wait
