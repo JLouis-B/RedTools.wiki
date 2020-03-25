@@ -1,5 +1,5 @@
 The information given is valid and tested for The Council.
-However it is possible that the tool works for other games developed by Cyanide, but without any guarantee.
+However it is possible that the tool works for other games developed by Cyanide/Big Bad Wolf, but without any guarantee.
 
 # Unpack the CPK files
 
