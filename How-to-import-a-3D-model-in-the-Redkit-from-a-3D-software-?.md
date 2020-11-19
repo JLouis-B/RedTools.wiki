@@ -23,13 +23,17 @@ After this, I import these files in the converter. To do this :
 
 ![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_modelInRedtools.png)
 
-- To add the LOD1 (less detailed), I go to .RE tools/LOD/LOD1 to select the LOD1 layer, and I load the LOD1 model with the "Select 3D models" button.
+- To add the LOD1 (less detailed), I go to Redkit tools/LOD/LOD/LOD1 to select the LOD1 layer, and I load the LOD1 model with the "Select 3D models" button.
 
 ![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_menu_lod.png)
 
-- Now, I will set the size of my object. I go to Redkit tools/Size, and I set the size of the object. This will be the size of the object in the redkit.
+- Now, I will set the size of my object. I go to Redkit tools/Size, and I set the size of the object. This will be the size of the object in the Redkit.
 
-![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_size.PNG)
+![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_sizeOriginal.PNG)
+
+- To ensure that the model scale stays the same, copy the last three numbers of one the values and bring them behind the comma eg. 0.21774 meters is not the actual size of the church that is 21,774 meters high in the 3D program
+
+![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_sizeFixed.PNG)
 
 - After this, select "RedEngine (.re)" in the format selector, set the name of your file, and click on the "Export" button.
 
