@@ -93,6 +93,7 @@ We import the second file (LOD0, LOD1, LOD2)
 
 Check your Mesh
 - If collision aligns to the mesh -> if not repeat process from the beginning and /or adjust your models in your 3D program if necessary 
+![Redkit flip collision mesh](http://jlouisb.users.sourceforge.net/img/tuto_redkit_flipCollision.png)
 - Adjust textures if necessary and remove data if necessary -> Follow the procedure described below. 
 - Then Save
 
@@ -109,6 +110,8 @@ You see nothing or some parts are invisible -> Check List of materials if the in
 You see nothing or some parts are invisible -> Check normals of the model in 3D program
 
 Your mesh has textures missing -> assign them manually or reassign them by clicking the button Reassign (picture: reassign underlined blue) 
+
+![Redkit missing textures](http://jlouisb.users.sourceforge.net/img/tuto_redkit_missingTextures.png)
 
 You see no collision -> Click Show collision if you still have problems go to Tools/ Swap collision triangles this changes the normals of the collision mesh and repeat from start until fixed
 
