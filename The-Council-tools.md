@@ -23,7 +23,7 @@ The software can load and export two type of files :
 So it's generally this type of file that you'll want to load, so that the model includes the textures.
 
 You just have to click on "Select a 3D model" button and choose a file to load it.
-If a 3D model have been previously loaded it will be removed from the scene.
+If a 3D model has been previously loaded it will be removed from the scene.
 
 When the model is loaded, if you want to export it, select the export format in the "Format" combo box and enter the name of the exported file without the extension (eg. 'file' will be named 'file.obj' if you have selected the OBJ format)
 
