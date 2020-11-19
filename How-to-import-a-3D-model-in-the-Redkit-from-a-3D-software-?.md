@@ -29,11 +29,11 @@ After this, I import these files in the converter. To do this :
 
 - Now, I will set the size of my object. I go to Redkit tools/Size, and I set the size of the object. This will be the size of the object in the Redkit.
 
-![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_sizeOriginal.PNG)
+![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_sizeOriginal.png)
 
 - To ensure that the model scale stays the same, copy the last three numbers of one the values and bring them behind the comma eg. 0.21774 meters is not the actual size of the church that is 21,774 meters high in the 3D program
 
-![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_sizeFixed.PNG)
+![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_sizeFixed.png)
 
 - After this, select "RedEngine (.re)" in the format selector, set the name of your file, and click on the "Export" button.
 
