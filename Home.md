@@ -5,7 +5,7 @@ This software is a toolbox made in particular to export/import 3D models for the
 In particular you can : 
 - Unpack the data of the games
 - Load many 3D models, obj, fbx... but also the models of the games with rig and animations.
-- Export the loaded models in a fex common formats like obj, dae... but also for the Redkit.
+- Export the loaded models in a variety of common formats like obj, dae... but also for the Redkit.
 - Use the tools of the software to search a file, check the materials and related files...
 
 
