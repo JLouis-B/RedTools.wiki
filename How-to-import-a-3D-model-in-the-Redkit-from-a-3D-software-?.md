@@ -56,9 +56,11 @@ Often the basic collision creation Redkit provides is not enough, that’s why w
 - Click on the "Select 3D models" button, and  load LOD0 (the most detailed LOD) model.
 - To add the LOD1 (less detailed),  go to Redkit tools/LOD/LOD1 to select the LOD1 layer, and I load the LOD1 model with the "Select 3D models" button.
 - To add the LOD2 (even less detailed),  go to Redkit tools/LOD/LOD2 to select the LOD2 layer, and load the LOD2 model with the "Select 3D models" button.
-- Don’t add the Collision mesh LOD/Collision mesh must be empty! 
+- Don’t add the Collision mesh LOD/Collision mesh must be empty!
+![Redkit flip collision mesh](http://jlouisb.users.sourceforge.net/img/tuto_redkit_lodColl.png)
 - Set the size of the object. Go to Redkit tools/Size, and set the size of the object. This will be the size of the object in the Redkit.
 - After this, select "RedEngine (.re)" in the format selector, set the name of your file, and click on the "Export" button. 
+![Redkit flip collision mesh](http://jlouisb.users.sourceforge.net/img/tuto_redkit_logs.png)
 
 Now you have the “yourname”.re file for example church_outskirts.re but we don’t import it into Redkit yet.
 
@@ -68,11 +70,13 @@ Close the Converter and restart it.
 Don’t close the converter and clear the LOD we used
 - To clear the LODs go to Redkit tools/LOD/Clear all LODs. After that we have to set LOD0 as active LOD for importing meshes. 
 
+![Redkit flip collision mesh](http://jlouisb.users.sourceforge.net/img/tuto_redkit_clearLODS.png)
 We want to import the file coll_mesh into the converter now
 - Click on the "Select 3D models" button, and load the coll_mesh model as LOD0.
 - Set the size of the object. Go to Redkit tools/Size, and set the size of the object.
 
 It’s important that we set the size of the coll_mesh to the same xyz size as the LOD0(LOD1, LOD2) we used before, not bigger, not smaller! If the coll_mesh is not as big as the LODs it will be misplaced from the LODs and not fit. 
+![Collision mesh size](http://jlouisb.users.sourceforge.net/img/tuto_redkit_collisionSize.png)
 
 - After this, select "RedEngine (.re)" in the format selector, use the name you used above for exporting LOD0(LOD1, LOD2) as yourname_coll and click on the "Export" button.
 
@@ -80,10 +84,12 @@ You have now a “yourname_coll”.re file like church_outskirts_coll.re and we 
 - Open the Redkit, and import the textures (right click/import/textures) before the .re files
 - Import the file yourname_coll.re (right click/import/mesh)
 - A window pops up, change the name of the file from “yourname_coll” to “yourname” and click ok and ok again
-
+![Redkit flip collision mesh](http://jlouisb.users.sourceforge.net/img/tuto_redkit_collisionImport.png)
 
 - Open the imported file “yourname” and go to Collision/Create exact collision
-- Turn on Show collision by clicking that button and check 
+![Redkit collision prepare](http://jlouisb.users.sourceforge.net/img/tuto_redkit_collisionPrepare.png)
+- Turn on Show collision by clicking that button and check
+![Redkit collision mesh](http://jlouisb.users.sourceforge.net/img/tuto_redkit_collisionMesh.png)
 - Save your file and close it
 We import the second file (LOD0, LOD1, LOD2)
 - Import the file yourname.re (right click/import/mesh)
@@ -93,7 +99,7 @@ We import the second file (LOD0, LOD1, LOD2)
 
 Check your Mesh
 - If collision aligns to the mesh -> if not repeat process from the beginning and /or adjust your models in your 3D program if necessary 
-![Redkit flip collision mesh](http://jlouisb.users.sourceforge.net/img/tuto_redkit_flipCollision.png)
+![Redkit collision mesh](http://jlouisb.users.sourceforge.net/img/tuto_redkit_flipCollision.png)
 - Adjust textures if necessary and remove data if necessary -> Follow the procedure described below. 
 - Then Save
 
