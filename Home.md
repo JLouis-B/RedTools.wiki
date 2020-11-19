@@ -13,4 +13,5 @@ Check the tutorials :
 - [The Witcher 1 tuto](https://github.com/JLouis-B/RedTools/wiki/Export-The-Witcher-1-3D-models)
 - [The Witcher 2 tuto](https://github.com/JLouis-B/RedTools/wiki/Export-The-Witcher-2-3D-models)
 - [The Witcher 3 tuto](https://github.com/JLouis-B/RedTools/wiki/Export-The-Witcher-3-3D-models)
-- [Redkit tuto](https://github.com/JLouis-B/RedTools/wiki/How-to-import-a-3D-model-in-the-Redkit-from-a-3D-modelling-software-%3F)
+- [Redkit tuto](https://github.com/JLouis-B/RedTools/wiki/How-to-import-a-3D-model-in-the-Redkit-from-a-3D-software-%3F)
+- [The Council tuto](https://github.com/JLouis-B/RedTools/wiki/The-Council-tools)
