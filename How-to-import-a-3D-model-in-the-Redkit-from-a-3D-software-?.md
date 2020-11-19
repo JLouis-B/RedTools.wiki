@@ -25,7 +25,7 @@ After this, I import these files in the converter. To do this :
 
 - To add the LOD1 (less detailed), I go to Redkit tools/LOD/LOD/LOD1 to select the LOD1 layer, and I load the LOD1 model with the "Select 3D models" button.
 
-![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_menu_lod.png)
+![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_lodMenu.png)
 
 - Now, I will set the size of my object. I go to Redkit tools/Size, and I set the size of the object. This will be the size of the object in the Redkit.
 
@@ -41,7 +41,7 @@ Now you have your .re file.
 
 ### Import in the Redkit
 
-Open the Redkit, and import the textures before the .re file.
-Import your .re file (right click/import/mesh), and your model is ready in the redkit.
+Open the Redkit, and import the textures before the .re file. Import your .re file (right click/import/mesh), and your model is ready in the Redkit.
 
-![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_redkit.PNG)
+![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_redkitImport.png)
+![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_redkitImported.png)
