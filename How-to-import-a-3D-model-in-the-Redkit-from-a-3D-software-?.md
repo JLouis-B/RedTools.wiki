@@ -21,7 +21,7 @@ After this, I import these files in the converter. To do this :
 - Start the converter
 - Click on the "Select 3D models" button, and I load my LOD0 (the most detailed LOD) model.
 
-![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_lod0_w2ent.PNG)
+![](tuto_redkit_modelInRedtools.png)
 
 - To add the LOD1 (less detailed), I go to .RE tools/LOD/LOD1 to select the LOD1 layer, and I load the LOD1 model with the "Select 3D models" button.
 
