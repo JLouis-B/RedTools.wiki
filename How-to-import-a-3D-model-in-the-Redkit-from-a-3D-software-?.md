@@ -71,6 +71,7 @@ Don’t close the converter and clear the LOD we used
 - To clear the LODs go to Redkit tools/LOD/Clear all LODs. After that we have to set LOD0 as active LOD for importing meshes. 
 
 ![Redkit flip collision mesh](http://jlouisb.users.sourceforge.net/img/tuto_redkit_clearLODS.png)
+
 We want to import the file coll_mesh into the converter now
 - Click on the "Select 3D models" button, and load the coll_mesh model as LOD0.
 - Set the size of the object. Go to Redkit tools/Size, and set the size of the object.
