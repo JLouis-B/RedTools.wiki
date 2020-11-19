@@ -97,18 +97,29 @@ Check your Mesh
 - Then Save
 
 ### Problems and solutions (in the Mesh Editor/opened Mesh)
+
 **Material Tab**
-You see nothing -> mesh might be too small check size
+
+You see nothing -> mesh might be too small check size.
+
 You see nothing or some parts are invisible -> Check List of materials if the instances are destroyed or not (picture instance underlined yellow)
-    • if destroyed click Create Instance and assign base material manually or click the Button Reassign 
-    • if the Instance is already created go to tab Raport and follow procedure below 
+- if destroyed click Create Instance and assign base material manually or click the Button Reassign 
+- if the Instance is already created go to tab Raport and follow procedure below 
+
 You see nothing or some parts are invisible -> Check normals of the model in 3D program
+
 Your mesh has textures missing -> assign them manually or reassign them by clicking the button Reassign (picture: reassign underlined blue) 
+
 You see no collision -> Click Show collision if you still have problems go to Tools/ Swap collision triangles this changes the normals of the collision mesh and repeat from start until fixed
+
 Still problems with collision mesh -> Check normals of the coll_mesh in 3D program and repeat from start until fixed
+
 I can’t walk on the mesh -> Go to Tools/SwapCollisionTriangles
+
 Stil problems with walking on it -> Check normals of the coll_mesh in 3D program and repeat from start until fixed
+
 **Raport Tab (see above)**
+
 Problems material “x” is not used! Click on Fix! this deletes the unused material (see picture)
 
 After deleting unused materials all textures are wrong -> Save file and repeat steps above after: We import the second file
@@ -121,7 +132,7 @@ Other important entries to look at in the Properties Tab
 - autoHideDistance distance -> after which mesh get hidden 0= infinte distance
 - ShadowRenderingDistance -> how far shadows will be drawn when mesh in level and shadows added to mesh, override in level possible
 
-LOD Tab
+**LOD Tab**
 
 Adjust the distance when LOD switch only at PC, Xennon is for Xbox
 
