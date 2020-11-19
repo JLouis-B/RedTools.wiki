@@ -1,3 +1,5 @@
+_Thanks to Nemomallo from CD Projekt forum for greatly improving and redesigning this tutorial!_
+
 ### Prepare your models
 
 In the first place, you have to export your 3D models in a format supported by the converter.
