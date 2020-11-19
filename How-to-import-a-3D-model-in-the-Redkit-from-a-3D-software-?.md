@@ -1,19 +1,19 @@
 ### Prepare your models
 
 In the first place, you have to export your 3D models in a format supported by the converter.
-The list of the supported formats is the list of the formats supported by the Irrlicht engine or by the Assimp, you can find these list [here](http://irrlicht.sourceforge.net/?page_id=45) and [here](https://github.com/assimp/assimp) (There's also 3D World Studio (.smf) and other because these lists aren't up to date).
+The list of the supported formats is the list of the formats supported by the Irrlicht engine or by the Assimp, you can find these list [here](http://irrlicht.sourceforge.net/?page_id=45) and [here](https://github.com/assimp/assimp) (There's also 3D World Studio (.smf) and other formats because these lists aren't up to date).
 
 About the textures of your model :
 - Don't use capital letters in the name of the textures, it can cause problems
 - For a normal map, set the same name than the diffuse map, but with a "_n" suffix. For the specular maps, use the "_s" suffix
-- If the textures are not loaded correctly in the Redkit, you can set the textures manually.
+- If the textures are not loaded correctly in the Redkit, you can (re)set the textures manually.
 
 If you use more than one LOD, you should set each LOD at the same position in your 3D software and export each LOD in a separated file (one file per LOD).
 If you use a collision mesh, it works exactly like the LODs, set your collision mesh at the position of the object and export the collision mesh in a separated file.
 
-In this example, I have made a little 3D model in Blender (with 2 LOD), and I exported it in the .obj format, because it's a very simple format well supported by Blender and Irrlicht.
+In this example, I have made a 3D model in Blender (with 2 LOD), and I exported it in the .obj format, because it's a very simple format well supported by Blender and Irrlicht.
 
-![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_LOD0.PNG)
+![](http://jlouisb.users.sourceforge.net/img/tuto_redkit_blender.png)
 
 ### Usage of the converter
 
