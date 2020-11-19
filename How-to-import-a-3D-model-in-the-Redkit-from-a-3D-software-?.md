@@ -57,6 +57,7 @@ Often the basic collision creation Redkit provides is not enough, that’s why w
 - To add the LOD1 (less detailed),  go to Redkit tools/LOD/LOD1 to select the LOD1 layer, and I load the LOD1 model with the "Select 3D models" button.
 - To add the LOD2 (even less detailed),  go to Redkit tools/LOD/LOD2 to select the LOD2 layer, and load the LOD2 model with the "Select 3D models" button.
 - Don’t add the Collision mesh LOD/Collision mesh must be empty!
+
 ![Redkit flip collision mesh](http://jlouisb.users.sourceforge.net/img/tuto_redkit_lodColl.png)
 - Set the size of the object. Go to Redkit tools/Size, and set the size of the object. This will be the size of the object in the Redkit.
 - After this, select "RedEngine (.re)" in the format selector, set the name of your file, and click on the "Export" button. 
