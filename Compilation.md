@@ -6,7 +6,6 @@ To build the project yourself, the following libraries are needed :
 I also recommend to manually apply these changes to Irrlicht :
 1. Enable the DDS loader in IrrCompileConfig.h
 2. Apply [this fix](http://irrlicht.sourceforge.net/forum/viewtopic.php?t=43004) to the DDS loader 
-3. Replace the B3D mesh exporter by [this one](http://irrlicht.sourceforge.net/forum/viewtopic.php?f=2&t=50067&start=15) (should be integrated into Irrlicht soon)
 - [Assimp](https://github.com/assimp/assimp) with IrrAssimp (IrrAssimp is directly integrated into the project)
 Assimp can be disabled by :
 1. Disabling COMPILE_WITH_ASSIMP in CompileConfig.h
