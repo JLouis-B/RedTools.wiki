@@ -13,7 +13,7 @@ Next check [this step](https://github.com/JLouis-B/RedTools/wiki/Optimize-the-se
 
 ### Use the software to convert the models
 - Start The Witcher 3D models converter
-- At the top of the window, in the "Base Directory", set the folder where your files were extracted (click on the "..." button and select the folder)
+- At the top of the window, in the "Base Directory", set the folder where your files were extracted (click on the "..." button and select the folder).
 If it's not set, you will have issues such as missing textures.
 
 
