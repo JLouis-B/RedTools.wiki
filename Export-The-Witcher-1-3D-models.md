@@ -11,9 +11,10 @@ You can extract main.key wich contains most of the files of the game
 
 Next check [this step](https://github.com/JLouis-B/RedTools/wiki/Optimize-the-search-tool)
 
-### Use the W2ENT Converter to convert the models
+### Use the software to convert the models
 - Start The Witcher 3D models converter
-- At the top of the window, set the folder where your files are extracted
+- At the top of the window, in the "Base Directory", set the folder where your files were extracted (click on the "..." button and select the folder)
+If it's not set, you will have issues such as missing textures.
 
 
 - Load your .mdb file. If you search something but you don't know where is the file where it's stored, you can use the search tool (Menu/Search).
